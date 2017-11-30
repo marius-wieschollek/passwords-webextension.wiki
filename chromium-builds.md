@@ -3,3 +3,15 @@ You can find all releases of the extension on this page.
 
 ### Nextcloud Passwords Client - Chromium Builds
 * [Version 1.3.0 - 20.11.2017](chromium-builds/passwords-webextension-1.3.0.crx)
+    - Added Chromium compatibility
+    - Added context menu
+    - Added related password counter
+    - Improved UI animation
+    - Improved related passwords detection
+    
+* [Version 1.3.1 - 30.11.2017](chromium-builds/passwords-webextension-1.3.1.crx)
+    - Do not automatically close search
+    - Improved API error handling
+    - Fixed JSON parsing issues
+    - Fixed incorrect badge counter
+    - Fixed misleading search texts
