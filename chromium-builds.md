@@ -2,6 +2,10 @@ Due to limitations of the Chrome Web Store, the extension will not be published 
 You can find all releases of the extension on this page. 
 
 ### Nextcloud Passwords Client - Chromium Builds
+* [Version 1.4.1 - 21.01.2018](chromium-builds/passwords-webextension-1.4.1.crx)
+     - Improved polish translation (thanks to [Pafcioooo](https://github.com/pafcioooo))
+     - Fixed account suggestion not working if no url specified
+    
 * [Version 1.4.0 - 18.01.2018](chromium-builds/passwords-webextension-1.4.0.crx)
     - Support API level 21 
     - Added polish translation
