@@ -2,6 +2,9 @@ Due to limitations of the Chrome Web Store, the extension will not be published 
 You can find all releases of the extension on this page. 
 
 ### Nextcloud Passwords Client - Chromium Builds
+* [Version 1.5.1 - 31.05.2018](chromium-builds/passwords-webextension-1.5.1.crx)
+     - Fix error in password update
+
 * [Version 1.5.0 - 01.03.2018](chromium-builds/passwords-webextension-1.5.0.crx)
      - Remove local password storage
 
