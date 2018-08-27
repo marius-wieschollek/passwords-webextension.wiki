@@ -4,6 +4,9 @@ You can find all releases of the extension on this page.
 If you can not install the *.crx file, download the *.zip file and load it as [unpacked extension](https://a9t9.com/howto/install-chrome-extension-from-file)
 
 ### Nextcloud Passwords Client - Chromium Builds
+* [Version 1.5.2 - 27.08.2018](chromium-builds/passwords-webextension-1.5.2.crx) - [Download as .zip](chromium-builds/passwords-webextension-1.5.2.zip)
+     - Add compatibility with Chromium 68+
+
 * [Version 1.5.1 - 31.05.2018](chromium-builds/passwords-webextension-1.5.1.crx) - [Download as .zip](chromium-builds/passwords-webextension-1.5.1.zip)
      - Fix error in password update
 
