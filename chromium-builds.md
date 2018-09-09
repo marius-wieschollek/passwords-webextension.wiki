@@ -1,9 +1,7 @@
-Due to limitations of the Chrome Web Store, the extension will not be published there.
-You can find all releases of the extension on this page.
+**The Extension can be downloaded from the [official Chrome Web Store](https://chrome.google.com/webstore/detail/nextcloud-passwords/mhajlicjhgoofheldnmollgbgjheenbi).**
+This page is only used as archive.
 
-If you can not install the *.crx file, download the *.zip file and load it as [unpacked extension](https://a9t9.com/howto/install-chrome-extension-from-file)
-
-### Nextcloud Passwords Client - Chromium Builds
+### Nextcloud Passwords Client - Chromium Builds Archive
 * [Version 1.5.2 - 27.08.2018](chromium-builds/passwords-webextension-1.5.2.crx) - [Download as .zip](chromium-builds/passwords-webextension-1.5.2.zip)
      - Add compatibility with Chromium 68+
 
