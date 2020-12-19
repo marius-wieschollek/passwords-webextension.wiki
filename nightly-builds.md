@@ -16,7 +16,7 @@ The Firefox development build is provided directly from our build server as a si
 The Add-On also has automatic updates and only needs to be installed once.
 
 1. Open the [Passwords Firefox extension development build](https://git.mdns.eu/nextcloud/passwords-webextension/-/jobs/artifacts/testing/browse/dist/firefox-extension?job=Publish+Nightly+Firefox) in your browser.
-2. Locate the file " nextcloud_passwords_client-<version>-an+fx.xpi" and click on it.
+2. Locate the file `nextcloud_passwords_client-<version>-an+fx.xpi` and click on it.
 3. Click the download button and choose "Open with Firefox" in the download dialog.
 4. Allow the installation of the extension.
 3. Set up the extension as normal if necessary.
