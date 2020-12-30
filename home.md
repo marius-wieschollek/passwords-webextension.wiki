@@ -4,6 +4,9 @@ This is the wiki for the Nextcloud Passwords Browser Client.
 * [F.A.Q](faq)
 * [Nightly Builds](nightly-builds)
 
+### Extension Setup
+* [Firefox Desktop](setup-firefox-desktop)
+
 ### Downloads
 * [Firefox Extension](https://addons.mozilla.org/de/firefox/addon/nextcloud-passwords/)
 * [Chrome Extension](https://chrome.google.com/webstore/detail/nextcloud-passwords/mhajlicjhgoofheldnmollgbgjheenbi)
