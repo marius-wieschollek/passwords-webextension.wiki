@@ -1,8 +1,6 @@
 Nightly builds give you access to new features and bugfixes which are not yet in the stable app.
 But they may also contain new bugs and some functionality might not work as intended.
 
-__WARNING: The current nightly (version 2.0.0.+) is a complete rewrite of the extension and you can't revert back to the stable 1.9.+ version. You will of course be able to switch to the stable 2.0.+ version of the extension.__
-
 ### Install for Chrome
 The Chrome development build can be downloaded from the Google Chrome Webstore by accessing the hidden extension page directly.
 
