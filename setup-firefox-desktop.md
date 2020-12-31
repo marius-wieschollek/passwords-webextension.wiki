@@ -1,4 +1,4 @@
-Setting up the [official extension](https://addons.mozilla.org/de/firefox/addon/nextcloud-passwords?src=external-guide) with Firefox for Desktop PCs and Laptops can be done easily with the PassLink.
+Setting up the [official extension](https://addons.mozilla.org/de/firefox/addon/nextcloud-passwords?src=external-guide) with Firefox for Desktop PCs and Laptops can be done easily with PassLink.
 
 ## Step 1: Install the Extension
 ![Find the extension](./_files/setup/firefox-desktop-step-01-01.png)
@@ -6,8 +6,8 @@ Setting up the [official extension](https://addons.mozilla.org/de/firefox/addon/
 2. Click on "More"
 3. Click on "Apps and Extensions"
 4. Click on the "Official Firefox Client" entry.
-   A new tab with the Extension listing on the Mozilla Addon website will open.
-   
+   A new tab with the extension listing on the Mozilla Addon website will open.
+
 ![Install the extension](./_files/setup/firefox-desktop-step-01-02.png)
 1. Click on "Add to Firefox" to install the extension
 2. Confirm the installation by clicking on "Add" in the dialog
@@ -32,7 +32,7 @@ If this is your first time using PassLink, you might see a confirmation dialog f
 1. Tick the checkbox "Always allow https://<nextcloud domain> to open ext+passlink links" to avoid this dialog in the future.
 2. Click on "Open Link" to confirm the dialog
 
-![Confirm the codes](./_files/setup/firefox-desktop-step-02-04.png)
+![Compare the codes](./_files/setup/firefox-desktop-step-02-04.png)
 A new browser window will be opened by the extension. It shows a set of security codes.
 
 1. Check if the codes in the codes in the extension window and the PassLink dialog in the passwords app match.

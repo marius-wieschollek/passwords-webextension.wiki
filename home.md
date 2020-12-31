@@ -6,6 +6,7 @@ This is the wiki for the Nextcloud Passwords Browser Client.
 
 ### Extension Setup
 * [Firefox Desktop](setup-firefox-desktop)
+* [Chrome Desktop](setup-chrome-desktop)
 * [Kiwi Android](setup-kiwi)
 * [Manual Setup](setup-manual)
 
